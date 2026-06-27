@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/login
+
+Sitemap: https://rrautomation.com/sitemap.xml
+
+# R&R Automation - Printing Press Repair India
+# Heidelberg Komori Roland offset machine repair spare parts

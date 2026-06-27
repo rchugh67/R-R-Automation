@@ -1,0 +1,16 @@
+✅ Create folder: src/lib
+✅ Create file: src/lib/utils.ts
+
+✅ Create folder: src/types
+✅ Create file: src/types/index.ts
+
+✅ Create folder: src/data
+✅ Create files: src/data/services.ts, products.ts, testimonials.ts, constants.ts
+
+✅ Create folder: src/components/ui
+✅ Create files: src/components/ui/button.tsx, card.tsx, input.tsx, label.tsx, textarea.tsx
+
+✅ Create folder: src/components
+✅ Create files: src/components/Header.tsx, Hero.tsx, Services.tsx, SpareParts.tsx, Testimonials.tsx, Contact.tsx, FloatingCTA.tsx, Footer.tsx
+
+✅ Replace: src/App.tsx
